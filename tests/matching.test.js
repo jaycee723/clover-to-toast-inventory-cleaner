@@ -1,8 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { chooseReference } from '../src/matching.js';
-import { evaluateCategoryConflicts, suggestMissingCategories } from '../src/categories.js';
-import { normalizeNameConservatively } from '../src/normalization.js';
+import { chooseReference } from '../review/src/matching.js';
+import { evaluateCategoryConflicts, suggestMissingCategories } from '../review/src/categories.js';
+import { normalizeNameConservatively } from '../review/src/normalization.js';
 
 const refs = [
   { barcode: '036000291452', brand: 'American Spirit', product_name: 'American Spirit Blue', unit: 'pack', pack_count: '1', category: 'Tobacco', source_type: 'supplier_exact', approved: 'false' },

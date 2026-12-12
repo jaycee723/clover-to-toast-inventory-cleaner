@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { analyzeBarcode, equivalentGtin, parseNumericStringExactly, hasValidGtinChecksum } from '../src/barcode.js';
+import { analyzeBarcode, equivalentGtin, parseNumericStringExactly, hasValidGtinChecksum } from '../review/src/barcode.js';
 
 test('scientific notation parsing is exact without float math', () => {
   assert.deepEqual(parseNumericStringExactly('1.2345E+7'), { ok: true, digits: '12345000', reason: 'scientific-notation-exact' });

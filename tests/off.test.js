@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { lookupOpenFoodFacts } from '../src/off.js';
+import { lookupOpenFoodFacts } from '../review/src/off.js';
 
 test('returns unavailable when fetch missing', async () => {
   const result = await lookupOpenFoodFacts({ barcode: '036000291452', fetchImpl: null });

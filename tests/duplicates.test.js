@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { detectDuplicates } from '../src/matching.js';
+import { detectDuplicates } from '../review/src/matching.js';
 
 test('indexes by canonical barcode key', () => {
   const map = detectDuplicates([

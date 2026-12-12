@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { parseCsv, toCsv } from '../src/csv.js';
+import { parseCsv, toCsv } from '../review/src/csv.js';
 
 test('preserves leading zeros quotes and multiline values', () => {
   const source = 'barcode,name\n"00123","Line 1\nLine 2"\n"00045","""Quoted"" item"';

@@ -1,0 +1,8 @@
+{
+  "name": "CLOVER/TOAST INVENTORY TRANSFER TOOL & TAG MAKER",
+  "description": "In-browser Clover to Toast inventory transfer, barcode identity cleaning, customer price list PDF, and Avery price tag maker.",
+  "permissions": [],
+  "capabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
