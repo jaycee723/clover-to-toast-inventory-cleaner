@@ -143,3 +143,11 @@ npm run build
 
 ## 📄 License
 Private store operations application. All rights reserved.
+
+## Privacy-first identity review
+
+The browser-only identity review is also available at [`/review/`](./review/). Inventory and reference files stay local by default; this review tool does not extract invoice PDFs. It preserves existing category memberships, treats barcode checksums as structural evidence only, and offers Open Food Facts only as an optional last-priority suggestion.
+
+The review tool accepts CSV/XLSX inventory files. In workbooks, values in the `Categories` tab are treated as canonical category names, while existing item categories are kept unchanged. Reference CSV columns are `barcode,brand,product_name,variant,size,unit,pack_count,category,source_type,source_url,approved`; approved manual references take precedence over manufacturer, supplier, Clover-context, and Open Food Facts sources.
+
+Barcode review supports UPC-A, EAN-13, EAN-8, UPC-E candidates for ambiguous 8-digit codes, and GTIN-14. It does not repair check digits or silently convert between EAN-8 and UPC-E, and parses scientific notation exactly without floating-point conversion. The review interface provides filtering, pagination, separate name/barcode/category decisions, and review, approved-only, and audit CSV exports.
